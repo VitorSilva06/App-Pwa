@@ -12,7 +12,7 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
-const messaging = firebaseConfig.messaging();
+const messaging = getMessaging(app);
 
 messaging.onBackMessage((ms)=>{
     console.log('[firebase-messaging-sw.js] Menssagem recebida', ms);
