@@ -1,3 +1,5 @@
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.3.1/firebase-app.js";
+
 const firebaseConfig = {
     apiKey: "AIzaSyBIBEX3-sNZUYKAk-dATDULlaZv62CoZt4",
     authDomain: "pwa-notific.firebaseapp.com",

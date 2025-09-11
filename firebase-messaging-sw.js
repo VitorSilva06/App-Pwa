@@ -24,3 +24,4 @@ messaging.onBackMessage((ms)=>{
 
     self.registration.showNotification(notificacaoTitulo, notificacaoOpcao);
 });
+
