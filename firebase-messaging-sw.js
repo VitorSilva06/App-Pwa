@@ -1,5 +1,5 @@
-import {initializeApp} from ('https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js');
-import {messaging} from ('https://www.gstatic.com/firebasejs/12.2.1/firebase-messaging.js');
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
+import { getMessaging } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-messaging.js";
 
 const firebaseConfig = {
     apiKey: "AIzaSyBIBEX3-sNZUYKAk-dATDULlaZv62CoZt4",

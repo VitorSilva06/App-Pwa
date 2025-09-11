@@ -13,23 +13,25 @@ const messaging = firebaseConfig.messaging();
 
 function solicitarPermissao() {
     Notification.requestPermission().then((permissao) => {
-        if (permissao == 'granted') {
+        if (permissao === 'granted') {
             console.log('Permissão aceita!');
 
-            messaging.getToken({ vaiidkey: 'BFpGDtoQRxeOpoc2pfeVw72HUE2Kyypu_dst4lXR6ulInF_QG5sWSo98XFMY5mTNzQgpMQIHeRY6KqqA7jBS4GQ' }).then((cToken) => {
+            getToken(messaging, {
+                vapidKey: 'BFpGDtoQRxeOpoc2pfeVw72HUE2Kyypu_dst4lXR6ulInF_QG5sWSo98XFMY5mTNzQgpMQIHeRY6KqqA7jBS4GQ'
+            }).then((cToken) => {
                 if (cToken) {
-                    console.log('Token do dispositivo OK!');
+                    console.log('Token do dispositivo OK!', cToken);
                 } else {
                     console.log('Token do dispositivo não recebido!');
                 }
             }).catch((erro) => {
-                console.erro('Ocorreu um erro no Token.', erro);
+                console.error('Ocorreu um erro no Token.', erro);
             });
         } else {
-            console.log('Permissão negada!')
+            console.log('Permissão negada!');
         }
     });
 }
 
 const btn_permissao = document.getElementById('btn-permissao');
-btn_permissao.addEventListener('click', solicitarPermissaoq());
+btn_permissao.addEventListener('click', solicitarPermissao());
